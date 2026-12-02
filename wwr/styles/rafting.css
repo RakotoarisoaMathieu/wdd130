@@ -898,5 +898,65 @@ main > h1 {
     margin: 30px 16px;
     padding: 20px;
     color: var(--primary-color);
-    font-family: var(--heading-font);
+    fon t-family: var(--heading-font);
+}
+
+/* =================================
+   GLOBAL RESPONSIVE IMPROVEMENTS
+================================= */
+
+img {
+    max-width: 100%;
+}
+
+@media screen and (max-width: 600px) {
+
+    header,
+    main,
+    footer {
+        width: 100%;
+    }
+
+    .site-header {
+        grid-template-columns: 1fr;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .hero > img {
+        height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .adventure-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .adventure-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
 }
