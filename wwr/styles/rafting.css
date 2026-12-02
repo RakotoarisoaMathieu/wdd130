@@ -888,3 +888,15 @@ header img {
     }
 
 }
+
+/* =================================
+   TRIPS PAGE - MAIN HEADING
+================================= */
+
+main > h1 {
+    text-align: center;
+    margin: 30px 16px;
+    padding: 20px;
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+}
