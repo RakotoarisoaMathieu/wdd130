@@ -960,3 +960,8 @@ img {
     }
 
 }
+
+.hero article h2 {
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
